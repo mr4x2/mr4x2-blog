@@ -1,10 +1,103 @@
 [
   {
+    "title": "From S3 to GPU in One Copy",
+    "url": "https://spiraldb.com/blog/from-s3-to-gpu-in-one-copy",
+    "site": "spiraldb.com",
+    "date": "2026-12-04",
+    "tags": [
+      "storage"
+    ],
+    "note": "",
+    "excerpt": "Transcript of Onur Satici's QCon London 2026 talk on streaming Vortex files from S3 into GPU memory."
+  },
+  {
+    "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one/",
+    "site": "openai.com",
+    "date": "2026-12-04",
+    "tags": [
+      "cloud",
+      "technology",
+      "storage"
+    ],
+    "note": "",
+    "excerpt": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second."
+  },
+  {
+    "title": "I have to bury my talent in yesterday",
+    "url": "https://docs.google.com/document/d/1OhhuBRXUetyVDWU5fYT3yHeuWKuBnba8g14ay2xTRmg/view?tab=t.0",
+    "site": "docs.google.com",
+    "date": "2026-12-04",
+    "tags": [
+      "blog",
+      "technology"
+    ],
+    "note": "",
+    "excerpt": "Original: https://mp.weixin.qq.com/s/zk0KxuLzhmMJ4LPYW_OHMA translated by Gemini  I have to bury my talent in yesterday A few days ago, DeepSeek v4.1 was released, pushing the capability level of small models to a whole new height. The speed of AI development has far exceeded everyone's expectati..."
+  },
+  {
+    "title": "Frontend for systems engineers",
+    "url": "https://tj-zhang.com/blog/frontend-for-systems-engineers/",
+    "site": "tj-zhang.com",
+    "date": "2026-12-04",
+    "tags": [
+      "technology"
+    ],
+    "note": "",
+    "excerpt": "Understand frontend through state ownership, derived views, and synchronization. The examples are in React; the concepts are not."
+  },
+  {
+    "title": "All Developers - The Consensus",
+    "url": "https://theconsensus.dev/developers.html",
+    "site": "theconsensus.dev",
+    "date": "2026-12-04",
+    "tags": [
+      "blog",
+      "technology"
+    ],
+    "note": "",
+    "excerpt": "Every developer blog The Consensus follows, linking straight out to each writer's own site."
+  },
+  {
+    "title": "Building a Datacenter Part 2",
+    "url": "https://docsend.com/view/v3d7gwx8mdv3chf4",
+    "site": "docsend.com",
+    "date": "2026-12-04",
+    "tags": [
+      "cloud",
+      "technology"
+    ],
+    "note": "",
+    "excerpt": "DocSend"
+  },
+  {
+    "title": "Agents aren’t humans (but they kinda are)",
+    "url": "https://blog.cloudflare.com/trusted-agent-delegation",
+    "site": "blog.cloudflare.com",
+    "date": "2026-12-04",
+    "tags": [
+      "ai"
+    ],
+    "note": "",
+    "excerpt": "AI agents act for millions, but servers see intermediaries that strip user visibility. This post defines the problem space and introduces a collaborative approach to safely identifying, allowing, and managing this automated traffic."
+  },
+  {
+    "title": "#2 Maximizing Success in Engineering Interviews",
+    "url": "https://www.no.lol/2019-03-25-maximizing-success-in-engineering-interviews/",
+    "site": "no.lol",
+    "date": "2026-12-04",
+    "tags": [],
+    "note": "",
+    "excerpt": "Here is today's 1:1 topic -- finding success in software engineering interviews. The person I spoke to is new to tech and has been feeling frustrated understanding how to maximize their chances of success. This is largely because they haven't received much feedback on what to improve on post-interview. There is much that isn't right about the tech interview process, but I'll save that post for another time. This guide is for maximizing success in that interview that's coming up for you next week."
+  },
+  {
     "title": "First Principles: Elon Musk on the Power of Thinking for Yourself",
     "url": "https://jamesclear.com/first-principles",
     "site": "jamesclear.com",
     "date": "2026-11-24",
-    "tags": [],
+    "tags": [
+      "productive"
+    ],
     "note": "",
     "excerpt": "Read this article to learn how brilliant minds like Elon Musk use first principles thinking to solve difficult problems and develop innovative solutions."
   },
@@ -13,7 +106,9 @@
     "url": "https://fi-le.net/verification/",
     "site": "fi-le.net",
     "date": "2026-11-24",
-    "tags": [],
+    "tags": [
+      "ai"
+    ],
     "note": "",
     "excerpt": "fi-le.net, the Fiefdom of Files"
   },
