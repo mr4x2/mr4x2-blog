@@ -24,17 +24,18 @@
     "url": "https://open.spotify.com/track/1wG0HYACxdu3Kdz3mI4ca6"
   },
   {
+    "title": "rockstar (feat. 21 Savage)",
+    "artists": [
+      "Post Malone",
+      "21 Savage"
+    ],
+    "url": "https://open.spotify.com/track/0e7ipj03S05BNilyu5bRzt"
+  },
+  {
     "title": "Motion Party",
     "artists": [
       "BossMan Dlow"
     ],
     "url": "https://open.spotify.com/track/53nEDUTKZNkZ1bwXrH9gBR"
-  },
-  {
-    "title": "on one tonight",
-    "artists": [
-      "Gunna"
-    ],
-    "url": "https://open.spotify.com/track/6EUcP55GlbmsmCzfL2vxtZ"
   }
 ]
