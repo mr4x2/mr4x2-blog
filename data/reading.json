@@ -1,5 +1,29 @@
 [
   {
+    "title": "The Daily Diff | High-Signal Papers & Discussions",
+    "url": "https://tdd.cat/",
+    "site": "tdd.cat",
+    "date": "2026-12-09",
+    "tags": [
+      "blog",
+      "technology"
+    ],
+    "note": "",
+    "excerpt": "A daily digest of hand-picked computer science research, curated arXiv papers, and Hacker News threads. Signal, not noise."
+  },
+  {
+    "title": "Guanzhou Hu",
+    "url": "https://www.josehu.com/",
+    "site": "josehu.com",
+    "date": "2026-12-09",
+    "tags": [
+      "blog",
+      "technology"
+    ],
+    "note": "",
+    "excerpt": "Feeling comfortably numb"
+  },
+  {
     "title": "From S3 to GPU in One Copy",
     "url": "https://spiraldb.com/blog/from-s3-to-gpu-in-one-copy",
     "site": "spiraldb.com",
