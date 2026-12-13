@@ -1,5 +1,16 @@
 [
   {
+    "title": "Essays",
+    "url": "https://www.paulgraham.com/articles.html",
+    "site": "paulgraham.com",
+    "date": "2026-12-13",
+    "tags": [
+      "blog"
+    ],
+    "note": "",
+    "excerpt": ""
+  },
+  {
     "title": "The Daily Diff | High-Signal Papers & Discussions",
     "url": "https://tdd.cat/",
     "site": "tdd.cat",
