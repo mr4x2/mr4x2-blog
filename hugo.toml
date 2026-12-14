@@ -17,14 +17,7 @@ title = 'mr4x2 blog'  # Title of your website
     categoryId = 'DIC_kwDOOFu3Xc4CoYd_'
     mapping = 'pathname'
     reactionsEnabled = '1'
-    data-emit-metadata="1"
-    data-input-position="top"
-    data-theme="light"
-    data-lang="en"
-    data-loading="lazy"
-    crossorigin="anonymous"
     inputPosition = 'bottom'
-    theme = 'light'
     lang = 'en'
 
 [markup]
