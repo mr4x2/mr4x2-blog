@@ -193,6 +193,23 @@
     padding-inline: var(--gutter);
   }
 
+  .skip-link {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 60;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: var(--fs-sm);
+    transform: translateY(-100%);
+  }
+  .skip-link:focus {
+    transform: none;
+  }
+
   .site-header {
     position: sticky;
     top: 0;

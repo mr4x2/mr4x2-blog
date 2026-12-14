@@ -14,7 +14,7 @@ A merge to `main`, or a sync commit, reaches https://mr4x2.com with no manual st
 ## How to get to it (user POV)
 
 - Merge a PR on GitHub, or wait for the hourly sync.
-- Actions → "Deploy Hugo site to Pages", "Sync reading" or "Sync top tracks" → Run workflow. That's a production action, so only do it when the author asked for it in this conversation.
+- Actions → "Build and deploy", "Sync reading" or "Sync top tracks" → Run workflow. That's a production action, so only do it when the author asked for it in this conversation.
 
 ## Driving it with read-only commands
 
