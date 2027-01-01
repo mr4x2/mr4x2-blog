@@ -1,5 +1,14 @@
 [
   {
+    "title": "Has evaluating engineering performance changed in 2026?",
+    "url": "https://lethain.com/eval-eng-perf-2026/",
+    "site": "lethain.com",
+    "date": "2027-01-01",
+    "tags": [],
+    "note": "",
+    "excerpt": "Part of my recent talk at Linear Orbit,\nabout everything that hasn’t changed in the past few years, focuses\non the many times I’ve had to relearn practices and tools over the course\nof my career.\nAn attendee earlier in their career sent me a follow-up question that flips the premise a bit:\n\nI’m particularly interested in how early-career engineers can develop independent technical judgment when AI is increasingly capable of handling the work through which that judgment was traditionally developed.\nIf you were starting your engineering career today, what would you deliberately invest your time in learning and doing, even if AI could already do it well?"
+  },
+  {
     "title": "Attention is your scarcest resource",
     "url": "https://www.benkuhn.net/attention/",
     "site": "benkuhn.net",
